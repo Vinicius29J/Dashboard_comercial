@@ -50,7 +50,7 @@ Tabela única `Vendas`, com campos como categoria, fabricante, segmento, loja, v
 
 ## Como abrir
 
-1. Baixe o arquivo `dashboard_comercial.pbix`.
+1. Baixe o arquivo dashboard-comercial.pbix.
 2. Abra no **Power BI Desktop** (gratuito, para Windows).
 3. Navegue pelas páginas pelos botões no topo.
 
